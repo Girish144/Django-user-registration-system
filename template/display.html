@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>
+
+    </title>
+    <style>
+        body{
+        background-color:yellow;
+        margin:auto;
+        }
+        table{
+        margin:auto;
+        margin-top:150px;
+        color:green;
+        border-spacing:2px;
+        }
+    </style>
+
+</head>
+<body>
+<table border="1">
+    <thead>
+    <tr>
+        <th>First_Name</th>
+        <th>Last_Name</th>
+        <th>Username</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    {%for i in form%}
+    <tbody>
+    <tr>
+        <td>{{i.first_name}}</td>
+        <td>{{i.last_name}}</td>
+        <td>{{i.username}}</td>
+        <td>{{i.email}}</td>
+    </tr>
+
+    </tbody>
+    {%endfor%}
+
+</table>
+
+</body>
+</html>
